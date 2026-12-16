@@ -1,0 +1,27 @@
+{
+  "base_model": "cointegrated/rubert-tiny2",
+  "revision": "e8ed3b0c8bbf4fb6984c3de043bf7d2f4e5969ae",
+  "pooling": "CLS, L2",
+  "seed": 42,
+  "batch_size": 16,
+  "epochs": 3,
+  "learning_rate": 3e-05,
+  "optimizer": "AdamW",
+  "temperature": 0.05,
+  "loss": "cross entropy with all correct answers per query",
+  "sampling": "unique query keys grouped by family and size",
+  "frozen_word_embeddings": true,
+  "max_grad_norm": 1.0,
+  "loss_by_epoch": [
+    1.7699892327994913,
+    1.19349231001405,
+    1.0805763838863052
+  ],
+  "train_sha256": "47b6f53b27518a7438b03782c1aef04d289304ce89221899b94718c95290d248",
+  "catalog_sha256": "4ec25fe86bd21f09d25f234b85abd43039c16f6941b5639aa839ed132505b8dc",
+  "versions": {
+    "torch": "2.8.0",
+    "transformers": "4.57.6",
+    "numpy": "2.3.3"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "source_rows": 1796,
+  "full_pairs": 1794,
+  "excluded": 2,
+  "duplicates": 1096,
+  "seed": 42,
+  "trials": 256,
+  "selected_trial_zero_based": 1,
+  "test_target_percent": 30,
+  "test_actual_percent": 29.9427,
+  "inputs_sha256": {
+    "2022год_НГП.xlsx": "9d5b289394db42068518d0d0f34073e9cdd526798ababe2ec7b07b33d78bc6cb",
+    "2023год_НГП.xlsx": "58e5db75d8995c5ff508d78987eea4a6e7b0e78f4074b6f0b62dafcbe70d181d"
+  },
+  "sheets": [
+    {
+      "book": "2022год_НГП.xlsx",
+      "sheet": "НГП",
+      "source_rows": 512,
+      "full_pairs": 512,
+      "only_query": 0,
+      "only_replacement": 0,
+      "internal_empty": 0
+    },
+    {
+      "book": "2022год_НГП.xlsx",
+      "sheet": "ОБС, НКТ",
+      "source_rows": 314,
+      "full_pairs": 314,
+      "only_query": 0,
+      "only_replacement": 0,
+      "internal_empty": 0
+    },
+    {
+      "book": "2023год_НГП.xlsx",
+      "sheet": "НГП",
+      "source_rows": 785,
+      "full_pairs": 785,
+      "only_query": 0,
+      "only_replacement": 0,
+      "internal_empty": 0
+    },
+    {
+      "book": "2023год_НГП.xlsx",
+      "sheet": "ОБС, НКТ",
+      "source_rows": 185,
+      "full_pairs": 183,
+      "only_query": 2,
+      "only_replacement": 0,
+      "internal_empty": 56
+    }
+  ],
+  "distributions": {
+    "prepared": {
+      "rows": 698,
+      "categories": {
+        "НГП": {
+          "count": 542,
+          "percent": 77.65
+        },
+        "ОБС": {
+          "count": 109,
+          "percent": 15.616
+        },
+        "НКТ": {
+          "count": 47,
+          "percent": 6.734
+        }
+      }
+    },
+    "train": {
+      "rows": 489,
+      "categories": {
+        "НГП": {
+          "count": 380,
+          "percent": 77.71
+        },
+        "ОБС": {
+          "count": 76,
+          "percent": 15.542
+        },
+        "НКТ": {
+          "count": 33,
+          "percent": 6.748
+        }
+      }
+    },
+    "test": {
+      "rows": 209,
+      "categories": {
+        "НГП": {
+          "count": 162,
+          "percent": 77.512
+        },
+        "ОБС": {
+          "count": 33,
+          "percent": 15.789
+        },
+        "НКТ": {
+          "count": 14,
+          "percent": 6.699
+        }
+      }
+    }
+  },
+  "query_groups": {
+    "prepared": 521,
+    "train": 370,
+    "test": 151
+  },
+  "catalog_size": 423,
+  "outputs_sha256": {
+    "data/prepared.csv": "f72313553739cebc433ec051993a777842c2997138c8a7f23c5ff52830846d9e",
+    "data/train.csv": "47b6f53b27518a7438b03782c1aef04d289304ce89221899b94718c95290d248",
+    "data/test.csv": "5505aa34f8a1cc4ec19360753ceecfca01973d822a6bbe20e04ec3498cbc0900",
+    "artifacts/catalog.csv": "4ec25fe86bd21f09d25f234b85abd43039c16f6941b5639aa839ed132505b8dc"
+  }
+}
